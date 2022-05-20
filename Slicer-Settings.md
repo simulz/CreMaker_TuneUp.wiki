@@ -1,6 +1,8 @@
 슬라이서 셋팅 값 (Cura 5.0 기준)
 
-| Settings | Values |
-| --- | --- |
-| Layer | < 0.3 |
-| Infill | > 20% |
+Settings | Values
+--- | ---
+층 두께 | < 0.3mm
+내부 채움 | > 20%
+벽 두께 | > 1.2mm
+상하 두께 | > 1.2mm
